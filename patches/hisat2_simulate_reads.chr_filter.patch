@@ -1,0 +1,15 @@
+diff --git a/hisat2_simulate_reads.py b/hisat2_simulate_reads.py
+index c503522..d5bc2cf 100755
+--- a/hisat2_simulate_reads.py
++++ b/hisat2_simulate_reads.py
+@@ -98,8 +98,8 @@ def read_genome(genome_file):
+         chr_dic[chr_name] = sequence
+ 
+ 
+-    chr_filter = [str(x) for x in list(range(1, 23)) + ['X', 'Y']]
+-    #chr_filter = None
++    # chr_filter = [str(x) for x in list(range(1, 23)) + ['X', 'Y']]
++    chr_filter = None
+ 
+     if chr_filter:
+         for chr_id, chr_seq in chr_dic.items():
